@@ -1,4 +1,5 @@
 'use client';
+import Image from 'next/image';
 import Link from 'next/link';
 import {useEffect,useRef,useState} from 'react';
 import {usePathname} from 'next/navigation';
@@ -38,7 +39,7 @@ export function AppointmentPopup(){
  return <>
  <button ref={trigger} lang={t.lang} className="appointment-launcher" aria-haspopup="dialog" aria-expanded={open} aria-controls="appointment-chat" onClick={()=>setOpen(true)}><svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 4h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-6 3V6a2 2 0 0 1 2-2Z" stroke="currentColor" strokeWidth="1.8"/><path d="M7 9h10M7 13h7" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round"/></svg><span>{t.shortTitle}<span className="launcher-hint">{t.hint}</span></span></button>
  <dialog lang={t.lang} id="appointment-chat" ref={dialog} className="appointment-chat" aria-labelledby="appointment-chat-title" aria-describedby="appointment-chat-explanation" onCancel={event=>{event.preventDefault();close();}} onClose={()=>setOpen(false)}>
- <div className="chat-shell"><header className="chat-header"><span className="chat-avatar" aria-hidden="true">H</span><div><h2 id="appointment-chat-title">{t.clinicName} · {t.assistant}</h2><p>{t.afterCall}</p></div><button type="button" className="chat-close" onClick={close} disabled={busy} aria-label={t.close}>×</button></header>
+ <div className="chat-shell"><header className="chat-header"><span className="chat-avatar" aria-hidden="true"><Image src="/images/symbol-lucky-white.svg" alt="" width={33} height={31} unoptimized/></span><div><h2 id="appointment-chat-title">{t.clinicName} · {t.assistant}</h2><p>{t.afterCall}</p></div><button type="button" className="chat-close" onClick={close} disabled={busy} aria-label={t.close}>×</button></header>
  <div className="chat-status" id="appointment-chat-explanation"><span aria-hidden="true">●</span> {t.status}</div>
  {appointmentPreview&&<div className="chat-preview">{t.preview}</div>}
  <div ref={body} className="chat-transcript">
