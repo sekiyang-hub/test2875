@@ -1,4 +1,4 @@
-# 연수행복치과의원 홈페이지
+# 행운치과의원 홈페이지
 
 Next.js App Router + TypeScript + Tailwind CSS. 대부분의 화면은 Server Components로 구성하고 정적 HTML로 내보냅니다. 모바일 메뉴와 FAQ는 기본 HTML details 요소를 사용합니다.
 

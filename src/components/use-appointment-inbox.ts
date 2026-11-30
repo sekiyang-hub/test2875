@@ -139,7 +139,7 @@ export function useAppointmentInbox(samples:Appointment[]){
  },[token,refresh]);
  const unread=unreadAppointments(rows).length;
  useEffect(()=>{
-  const title=document.title;document.title=unread?`(${unread}) 미확인 예약 신청 | 연수행복치과`:'예약 신청 관리 | 연수행복치과';
+  const title=document.title;document.title=unread?`(${unread}) 미확인 예약 신청 | 행운치과`:'예약 신청 관리 | 행운치과';
   return ()=>{document.title=title;};
  },[unread]);
  useEffect(()=>{
