@@ -4,7 +4,7 @@ import { clinic } from '@/config/clinic';
 import type { Language } from '@/content/languages';
 
 const labels = {
-  ko: { title: '연수행복치과의원 위치 지도', directions: '구글 지도에서 길찾기' },
+  ko: { title: '행운치과의원 위치 지도', directions: '구글 지도에서 길찾기' },
   en: { title: 'Clinic location on Google Maps', directions: 'Get directions in Google Maps' },
   zh: { title: '诊所位置地图', directions: '使用 Google 地图导航' },
   vi: { title: 'Bản đồ vị trí phòng khám', directions: 'Tìm đường trên Google Maps' },

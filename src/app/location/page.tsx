@@ -3,7 +3,7 @@ import { BreadcrumbSchema } from '@/components/structured-data';
 import { clinic, addressText } from '@/config/clinic';
 import { metadata } from '@/lib/seo';
 import { ClinicMap } from '@/components/clinic-map';
-export const generateMetadata = () => metadata('오시는 길 · 진료시간', `${addressText}. 연수행복치과의원 위치와 평일·주말·공휴일 진료시간 안내.`, '/location');
+export const generateMetadata = () => metadata('오시는 길 · 진료시간', `${addressText}. 행운치과의원 위치와 평일·주말·공휴일 진료시간 안내.`, '/location');
 export default function Page() {
  return <div className="container content"><Breadcrumb title="오시는 길"/><BreadcrumbSchema title="오시는 길" path="/location"/><PageIntro eyebrow="HOURS & LOCATION" title="오시는 길과 진료시간" description="방문에 필요한 정보를 한곳에서 확인하세요."/>
  <div className="content-grid"><section><h2>진료시간</h2><Hours/><p className="muted">점심시간 및 접수 마감시간은 확인 후 안내합니다.</p></section></div>

@@ -109,7 +109,7 @@ Deno.serve(async (req) => {
       return json({ bot: me.result?.username, chats: [...chats.values()] });
     }
     if (!chatId) return json({ error: "TELEGRAM_CHAT_ID not set" }, 400);
-    await sendTelegram(token, chatId, `✅ 연수행복치과 예약 알림이 연결되었습니다.\n새 신청이 들어오면 이 방으로 알려드립니다.\n\n${ADMIN_URL}`);
+    await sendTelegram(token, chatId, `✅ 행운치과 예약 알림이 연결되었습니다.\n새 신청이 들어오면 이 방으로 알려드립니다.\n\n${ADMIN_URL}`);
     return json({ sent: "test" });
   }
 
