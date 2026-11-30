@@ -43,7 +43,7 @@ export function AppointmentPopup(){
  <div className="chat-status" id="appointment-chat-explanation"><span aria-hidden="true">●</span> {t.status}</div>
  {appointmentPreview&&<div className="chat-preview">{t.preview}</div>}
  <div ref={body} className="chat-transcript">
- {step!=='done'&&<div className="chat-bubble bot"><strong>{t.greeting}</strong><p>{t.intro}</p><p>{t.callMedical} <a href={`tel:${clinic.phone}`}>{clinic.phone}</a></p>{language!=='ko'&&<p>{t.languageNote}</p>}</div>}
+ {step!=='done'&&<div className="chat-bubble bot"><strong>{t.greeting}</strong><p>{t.intro}</p><p>{t.callMedical}<br/><a href={`tel:${clinic.phone}`} style={{whiteSpace:'nowrap'}}>{clinic.phone}</a></p>{language!=='ko'&&<p>{t.languageNote}</p>}</div>}
  {step!=='welcome'&&step!=='done'&&step!=='review'&&answers.slice(0,Math.max(0,currentIndex)).map(answer=><div key={answer.edit} className="chat-answer"><small>{answer.label}</small><p>{answer.value}</p></div>)}
  <div className={step==='done'?'chat-bubble bot chat-done':'chat-bubble bot'} role="status" aria-live="polite">{step==='done'&&<h3 className="chat-done-title"><span aria-hidden="true">✓</span> {updated?t.updatedDoneTitle:t.doneTitle}</h3>}<p>{step==='done'?(appointmentPreview?t.previewDone:updated?t.updatedMessage:t.prompts.done):t.prompts[step]}</p></div>
  {step==='welcome'&&<div className="chat-welcome-options"><button className="button" onClick={()=>move('name')}>{t.start} <span aria-hidden="true">→</span></button><a href={`tel:${clinic.phone}`}>{t.call}</a><p>{t.notConfirmed}</p></div>}
