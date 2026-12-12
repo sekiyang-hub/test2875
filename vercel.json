@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/naver490cd41a8ecceddc4cb59c9dc1d34ab6.html", "destination": "/naver490cd41a8ecceddc4cb59c9dc1d34ab6/" },
+    { "source": "/google6e124a6b000c14d7.html", "destination": "/google6e124a6b000c14d7/" }
+  ]
+}
